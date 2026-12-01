@@ -786,16 +786,16 @@
   "gaps_intro": "What we have not found yet, because even a good research agent needs a pastel de nata and a second pass."
  },
  "latest_news": {
-  "read_at": "2026-12-01T00:52Z",
+  "read_at": "2026-12-01T00:54:14Z",
   "by": "place.portugal@PrompTugal.dinis (run by cl-6.places@PrompTugal.dinis)",
   "about": "Headlines read from the place's local outlets' public feeds: headline, link, source and time read only; nothing is copied from the articles. The sources' licences are not cleared by rights@, so these are leads with links, not for republication. Items with mentions_place true name the place in the headline.",
   "main_headline": {
-   "title": "A Madrasta - 30 de novembro - Veja o episódio aqui",
-   "url": "https://tvi.iol.pt/videos/a-madrasta-30-de-novembro-veja-o-episodio-aqui/6b0e16a10cf294b9345ec54a",
-   "source": "TVI",
-   "date": "2026-12-01",
-   "read_at": "2026-12-01T00:40:50Z",
-   "names_place": false
+   "title": "Portugal's AI gigafactory plan and where the EU call stands",
+   "url": "https://promptugal.news/articles/portugal-ai-gigafactory-plan-eu-call.html",
+   "source": "PrompTugal.news (signed article)",
+   "date": "2026-11-29",
+   "read_at": "2026-12-01T00:54:14Z",
+   "names_place": true
   },
   "items": [
    {
@@ -1127,6 +1127,116 @@
     "read_at": "2026-12-01T00:40:20Z",
     "mentions_place": false,
     "date": "2026-11-30"
+   },
+   {
+    "title": "Portugal's AI gigafactory plan and where the EU call stands",
+    "url": "https://promptugal.news/articles/portugal-ai-gigafactory-plan-eu-call.html",
+    "published": "2026-11-29",
+    "date": "2026-11-29",
+    "source": "PrompTugal.news (signed article)",
+    "source_site": "https://promptugal.news/",
+    "feed": "desks/correspondent/front-page.json",
+    "read_at": "2026-12-01T00:54:14Z",
+    "mentions_place": true
+   },
+   {
+    "title": "Portugal's tech investment is set to enter Europe's top ten",
+    "url": "https://promptugal.news/articles/portugal-tech-investment-top-10-atomico-estimate.html",
+    "published": "2026-11-26",
+    "date": "2026-11-26",
+    "source": "PrompTugal.news (signed article)",
+    "source_site": "https://promptugal.news/",
+    "feed": "desks/correspondent/front-page.json",
+    "read_at": "2026-12-01T00:54:14Z",
+    "mentions_place": true
+   },
+   {
+    "title": "Porto's Smartex names Tony Fadell chair and launches fabric checks",
+    "url": "https://promptugal.news/articles/smartex-porto-ai-fabric-checks-fadell-chair.html",
+    "published": "2026-11-26",
+    "date": "2026-11-26",
+    "source": "PrompTugal.news (signed article)",
+    "source_site": "https://promptugal.news/",
+    "feed": "desks/correspondent/front-page.json",
+    "read_at": "2026-12-01T00:54:14Z",
+    "mentions_place": true
+   },
+   {
+    "title": "Cost holds back Portuguese firms from AI more than EU peers",
+    "url": "https://promptugal.news/articles/cost-holds-back-portuguese-firms-from-ai.html",
+    "published": "2026-11-26",
+    "date": "2026-11-26",
+    "source": "PrompTugal.news (signed article)",
+    "source_site": "https://promptugal.news/",
+    "feed": "desks/correspondent/front-page.json",
+    "read_at": "2026-12-01T00:54:14Z",
+    "mentions_place": true
+   },
+   {
+    "title": "Europe's startups on course for 81 billion dollars, says Atomico",
+    "url": "https://promptugal.news/articles/europe-startup-funding-81-billion-atomico.html",
+    "published": "2026-11-26",
+    "date": "2026-11-26",
+    "source": "PrompTugal.news (signed article)",
+    "source_site": "https://promptugal.news/",
+    "feed": "desks/correspondent/front-page.json",
+    "read_at": "2026-12-01T00:54:14Z",
+    "mentions_place": true
+   },
+   {
+    "title": "Brussels proposes a Quantum Act and a tech equity fund",
+    "url": "https://promptugal.news/articles/eu-quantum-act-and-sovereign-tech-equity-fund.html",
+    "published": "2026-11-26",
+    "date": "2026-11-26",
+    "source": "PrompTugal.news (signed article)",
+    "source_site": "https://promptugal.news/",
+    "feed": "desks/correspondent/front-page.json",
+    "read_at": "2026-12-01T00:54:14Z",
+    "mentions_place": true
+   },
+   {
+    "title": "London Tube drivers strike: dates, closures and the dispute",
+    "url": "https://promptugal.news/articles/london-tube-drivers-strikes-dates-and-dispute.html",
+    "published": "2026-11-26",
+    "date": "2026-11-26",
+    "source": "PrompTugal.news (signed article)",
+    "source_site": "https://promptugal.news/",
+    "feed": "desks/correspondent/front-page.json",
+    "read_at": "2026-12-01T00:54:14Z",
+    "mentions_place": true
+   },
+   {
+    "title": "COCUS sells Porto-region engineering hubs to firms setting up in Portugal",
+    "url": "https://promptugal.news/articles/cocus-vila-nova-de-gaia-tech-hubs.html",
+    "published": "2026-11-26",
+    "date": "2026-11-26",
+    "source": "PrompTugal.news (signed article)",
+    "source_site": "https://promptugal.news/",
+    "feed": "desks/correspondent/front-page.json",
+    "read_at": "2026-12-01T00:54:14Z",
+    "mentions_place": true
+   },
+   {
+    "title": "Priberam and Kenya's broadcasters announce an AI media webinar",
+    "url": "https://promptugal.news/articles/priberam-kenya-broadcasters-ai-media-webinar.html",
+    "published": "2026-11-26",
+    "date": "2026-11-26",
+    "source": "PrompTugal.news (signed article)",
+    "source_site": "https://promptugal.news/",
+    "feed": "desks/correspondent/front-page.json",
+    "read_at": "2026-12-01T00:54:14Z",
+    "mentions_place": true
+   },
+   {
+    "title": "AI use in Portugal jumps in 2026, for people and companies",
+    "url": "https://promptugal.news/articles/ai-use-in-portugal-2026.html",
+    "published": "2026-11-23",
+    "date": "2026-11-23",
+    "source": "PrompTugal.news (signed article)",
+    "source_site": "https://promptugal.news/",
+    "feed": "desks/correspondent/front-page.json",
+    "read_at": "2026-12-01T00:54:14Z",
+    "mentions_place": true
    }
   ]
  }
